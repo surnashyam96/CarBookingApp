@@ -5,6 +5,7 @@ import json
 
 def lambda_handler(event, context):
     input = event
+    print('some files have been updated')
     print(event)
 
     return {
